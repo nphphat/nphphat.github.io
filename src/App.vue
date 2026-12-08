@@ -1,13 +1,7 @@
 <template>
-  <div>
-    <Navbar />
-
-    <HomePage />
-
-    <Footer />
-  </div>
+  <HomePage />
 </template>
 
 <script setup>
-import HomePage from './pages/homePage.vue';
+import HomePage from './pages/HomePage.vue';
 </script>

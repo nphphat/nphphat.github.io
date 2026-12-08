@@ -49,64 +49,25 @@ export default {
     tools: "Tools & Platforms"
   }
  },
-
 projects: {
-  label: "WHAT I'VE BUILT",
+  label: "MY WORK",
   title: "Featured Projects",
-  description:
-    "A selection of academic and personal projects that demonstrate my technical skills and problem-solving experience.",
+  description: "Explore some of my personal and academic projects.",
 
-  viewCode: "View Source Code",
-  liveDemo: "Live Demo",
   featured: "Featured",
+  viewProject: "Live Demo",
+  viewCode: "Source Code",
+  technologies: "Technologies",
 
-  items: {
-    "floor-plan": {
-      title: "Architectural Drawing Information Extraction",
-      category: "Computer Vision & Document Processing",
-      description:
-        "A system for analyzing architectural PDF drawings and extracting structured information about walls, doors, and related building elements. The extracted data is exported in JSON format."
-    },
-
-    "plastic-defect": {
-      title: "Plastic Surface Defect Detection",
-      category: "Computer Vision",
-      description:
-        "A computer vision project using YOLO to detect defects on plastic surfaces. Synthetic training data was generated from real data to address the limited availability of samples."
-    },
-
-    "library": {
-      title: "Library Management Website",
-      category: "Full-stack Web Development",
-      description:
-        "A web application for library management, featuring book CRUD operations and book borrowing management."
-    }
-  }
- },
+  noDemo: "Demo unavailable"
+},
  experience: {
-  label: "MY PROFESSIONAL JOURNEY",
+  label: "MY JOURNEY",
   title: "Work Experience",
-  description:
-    "My professional experience and contributions to software development projects.",
+  description: "My professional experience and contributions.",
 
-  items: {
-    cusc: {
-      position: "Intern",
-      company: "Can Tho University Software Center (CUSC)",
-      project: "WikiCrop – Crop Information Lookup Platform",
-
-      responsibilities: {
-        wikicrop:
-          "Developed and integrated modules for WikiCrop, a crop information lookup platform built on MediaWiki.",
-
-        keycloak:
-          "Integrated Keycloak for centralized identity and access management into the Wiki system to enhance user security and authentication.",
-
-        gitlab:
-          "Integrated GitLab into the system's web content and data management workflow, supporting efficient synchronization and version control."
-      }
-    }
-  }
+  responsibilities: "Responsibilities",
+  technologies: "Technologies"
 },
 contact: {
   label: "GET IN TOUCH",

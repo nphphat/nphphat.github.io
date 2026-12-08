@@ -49,64 +49,26 @@ export default {
     tools: "Công cụ & Nền tảng"
   }
  },
-
 projects: {
-  label: "NHỮNG SẢN PHẨM TÔI ĐÃ XÂY DỰNG",
-  title: "Dự án nổi bật",
-  description:
-    "Một số dự án học tập và cá nhân thể hiện kỹ năng kỹ thuật và khả năng giải quyết vấn đề của tôi.",
+  label: "DỰ ÁN CỦA TÔI",
+  title: "Dự án tiêu biểu",
+  description: "Khám phá một số dự án cá nhân và học tập của tôi.",
 
-  viewCode: "Xem mã nguồn",
-  liveDemo: "Xem Demo",
-  featured: "Dự án nổi bật",
+  featured: "Nổi bật",
+  viewProject: "Xem Demo",
+  viewCode: "Mã nguồn",
+  technologies: "Công nghệ sử dụng",
 
-  items: {
-    "floor-plan": {
-      title: "Trích xuất thông tin từ bản vẽ thiết kế kiến trúc",
-      category: "Computer Vision & Xử lý tài liệu",
-      description:
-        "Hệ thống phân tích bản vẽ kiến trúc PDF và trích xuất thông tin có cấu trúc về tường, cửa và các thành phần liên quan của công trình. Dữ liệu trích xuất được xuất dưới định dạng JSON."
-    },
-
-    "plastic-defect": {
-      title: "Phát hiện khuyết tật bề mặt nhựa",
-      category: "Computer Vision",
-      description:
-        "Dự án ứng dụng YOLO để phát hiện khuyết tật trên bề mặt nhựa. Dữ liệu huấn luyện nhân tạo được xây dựng từ dữ liệu thực tế nhằm giải quyết tình trạng thiếu dữ liệu mẫu."
-    },
-
-    "library": {
-      title: "Website quản lý thư viện",
-      category: "Phát triển Web Full-stack",
-      description:
-        "Ứng dụng web quản lý thư viện với các chức năng CRUD sách và quản lý hoạt động mượn sách."
-    }
-  }
- },
+  noDemo: "Chưa có bản Demo"
+}
+,
  experience: {
-  label: "HÀNH TRÌNH NGHỀ NGHIỆP",
+  label: "HÀNH TRÌNH CỦA TÔI",
   title: "Kinh nghiệm làm việc",
-  description:
-    "Kinh nghiệm thực tế và những đóng góp của tôi trong các dự án phát triển phần mềm.",
+  description: "Kinh nghiệm làm việc và những đóng góp của tôi.",
 
-  items: {
-    cusc: {
-      position: "Thực tập sinh",
-      company: "Trung tâm Công nghệ Phần mềm Đại học Cần Thơ (CUSC)",
-      project: "WikiCrop – Nền tảng tra cứu thông tin cây trồng",
-
-      responsibilities: {
-        wikicrop:
-          "Phát triển và tích hợp các module cho WikiCrop, nền tảng tra cứu thông tin cây trồng được xây dựng trên MediaWiki.",
-
-        keycloak:
-          "Tích hợp Keycloak để quản lý tập trung danh tính và quyền truy cập vào hệ thống Wiki, nâng cao tính bảo mật và xác thực người dùng.",
-
-        gitlab:
-          "Tích hợp GitLab vào quy trình quản lý nội dung và dữ liệu của hệ thống, hỗ trợ đồng bộ hóa và quản lý phiên bản."
-      }
-    }
-  }
+  responsibilities: "Công việc thực hiện",
+  technologies: "Công nghệ sử dụng"
 },
 contact: {
   label: "KẾT NỐI VỚI TÔI",

@@ -1,9 +1,10 @@
 
+
 <template>
   <section id="experience" class="experience-section">
     <div class="container">
 
-      <!-- Work Experience -->
+      <!-- Section Heading -->
       <div class="section-heading">
         <span class="section-label">
           {{ content.experience.label }}
@@ -18,6 +19,7 @@
         </p>
       </div>
 
+      <!-- Experience Timeline -->
       <div class="experience-timeline">
 
         <article
@@ -34,46 +36,49 @@
           <!-- Experience Card -->
           <div class="experience-card">
 
+            <!-- Header -->
             <div class="experience-header">
 
               <div>
-                <span class="experience-period">
-                  {{ item.period }}
-                </span>
-
                 <h3>
-                  {{ content.experience.items[item.id].position }}
+                  {{ item.position[language] }}
                 </h3>
 
                 <h4>
-                  {{ content.experience.items[item.id].company }}
+                  {{ item.company[language] }}
                 </h4>
               </div>
 
-              <div class="company-icon">
-                💼
-              </div>
+              <span class="experience-period">
+                {{ item.period[language] }}
+              </span>
 
             </div>
 
-            <div class="project-name">
-              {{ content.experience.items[item.id].project }}
-            </div>
+            <!-- Description -->
+            <p class="section-description">
+              {{ item.description[language] }}
+            </p>
 
             <!-- Responsibilities -->
+            <h5 class="project-name">
+              {{ content.experience.responsibilities }}
+            </h5>
+
             <ul class="responsibility-list">
               <li
-                v-for="responsibility in item.responsibilities"
-                :key="responsibility"
+                v-for="(responsibility, index) in item.responsibilities"
+                :key="index"
               >
-                {{
-                  content.experience.items[item.id]
-                    .responsibilities[responsibility]
-                }}
+                {{ responsibility[language] }}
               </li>
             </ul>
 
             <!-- Technologies -->
+            <h5 class="project-name">
+              {{ content.experience.technologies }}
+            </h5>
+
             <div class="technology-list">
               <span
                 v-for="tech in item.technologies"
@@ -85,11 +90,9 @@
             </div>
 
           </div>
-
         </article>
 
       </div>
-
     </div>
   </section>
 </template>
@@ -98,7 +101,7 @@
 import { useLanguage } from '../../composables/useLanguage';
 import { experiences } from '../../data/experience';
 
-const { content } = useLanguage();
+const { language, content } = useLanguage();
 </script>
 
 <style scoped>

@@ -32,7 +32,7 @@
 
             <img
               :src="project.image"
-              :alt="content.projects.items[project.id].title"
+              :alt="project.title[language]"
               loading="lazy"
             />
 
@@ -49,15 +49,15 @@
           <div class="project-content">
 
             <span class="project-category">
-              {{ content.projects.items[project.id].category }}
+              {{ project.category[language] }}
             </span>
 
             <h3>
-              {{ content.projects.items[project.id].title }}
+              {{ project.title[language] }}
             </h3>
 
             <p class="project-description">
-              {{ content.projects.items[project.id].description }}
+              {{ project.description[language] }}
             </p>
 
             <!-- Technologies -->
@@ -95,7 +95,7 @@
                 rel="noopener noreferrer"
                 class="project-link"
               >
-                {{ content.projects.liveDemo }}
+                {{ content.projects.viewProject }}
                 <span>↗</span>
               </a>
 
@@ -115,7 +115,7 @@
 import { useLanguage } from '../../composables/useLanguage';
 import { projects } from '../../data/projects';
 
-const { content } = useLanguage();
+const { language, content } = useLanguage();
 </script>
 
 <style scoped>
