@@ -1,0 +1,22 @@
+:root {
+  /* Colors */
+  --color-primary: #2563eb;
+  --color-primary-dark: #1d4ed8;
+
+  --color-background: #ffffff;
+  --color-surface: #f8fafc;
+
+  --color-text: #1e293b;
+  --color-text-secondary: #64748b;
+
+  /* Typography */
+  --font-family: "Inter", sans-serif;
+
+  /* Layout */
+  --container-width: 1100px;
+  --navbar-height: 72px;
+
+  /* Effects */
+  --border-radius: 12px;
+  --transition: 0.3s ease;
+}
