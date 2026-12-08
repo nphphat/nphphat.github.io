@@ -96,7 +96,7 @@
 
 <script setup>
 import { useLanguage } from '../../composables/useLanguage';
-import { experiences, education } from '../../data/experience';
+import { experiences } from '../../data/experience';
 
 const { content } = useLanguage();
 </script>

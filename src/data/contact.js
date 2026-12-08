@@ -13,7 +13,7 @@ export const contactInfo = {
     {
       id: "linkedin",
       label: "LinkedIn",
-      url: "YOUR_LINKEDIN_URL"
+      url: "https://www.linkedin.com/in/nphphat28072004/"
     }
   ]
 };
