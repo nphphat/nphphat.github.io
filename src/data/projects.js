@@ -4,8 +4,8 @@ export const projects = [
     id: "floor-plan-extraction",
 
     title: {
-      EN: "Vietnamese Floor Plan Extraction",
-      VI: "Trích xuất thông tin bản vẽ kiến trúc"
+      EN: "Vietnamese Architectural Drawing Information Extraction",
+      VI: "Trích xuất thông tin từ bản vẽ kiến trúc ở Việt Nam"
     },
 
     description: {
@@ -29,7 +29,7 @@ export const projects = [
       "Streamlit"
     ],
 
-    github: "YOUR_GITHUB_REPOSITORY_URL",
+    github: "https://github.com/nphphat/Vietnamese-Architectural-Drawing-Information-Extraction",
 
     demo: "",
 
@@ -37,17 +37,17 @@ export const projects = [
   },
 
   {
-    id: "plastic-defect-detection",
+    id: "printing-error-defect-detection",
 
     title: {
-      EN: "Plastic Surface Defect Detection",
-      VI: "Phát hiện lỗi bề mặt nhựa"
+      EN: "Printing Error Defect Detection",
+      VI: "Phát hiện lỗi in ấn bề mặt nhựa"
     },
 
     description: {
-      EN: "An object detection project using YOLO to identify defects on plastic surfaces, with additional training data generated to address limited dataset availability.",
+      EN: "An object detection project using YOLO to printing error defects on plastic surfaces, with additional training data generated to address limited dataset availability.",
 
-      VI: "Dự án sử dụng YOLO để phát hiện lỗi trên bề mặt nhựa, kết hợp tạo thêm dữ liệu huấn luyện nhằm giải quyết hạn chế về số lượng dữ liệu."
+      VI: "Dự án sử dụng YOLO để phát hiện lỗi in ấn trên bề mặt nhựa, kết hợp tạo thêm dữ liệu huấn luyện nhằm giải quyết hạn chế về số lượng dữ liệu."
     },
 
     category: {
@@ -55,7 +55,7 @@ export const projects = [
       VI: "Thị giác máy tính"
     },
 
-    image: "/images/projects/plastic-defect.png",
+    image: "/images/projects/printing-error-defect.png",
 
     technologies: [
       "Python",
@@ -63,7 +63,7 @@ export const projects = [
       "OpenCV"
     ],
 
-    github: "YOUR_GITHUB_REPOSITORY_URL",
+    github: "https://github.com/nphphat/Printing-Error-Detection",
 
     demo: "",
 
@@ -98,7 +98,7 @@ export const projects = [
       "Node.js"
     ],
 
-    github: "YOUR_GITHUB_REPOSITORY_URL",
+    github: "https://github.com/nphphat/Library-Management",
 
     demo: "",
 
